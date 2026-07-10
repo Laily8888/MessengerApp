@@ -26,7 +26,8 @@ public class ChatFrame extends javax.swing.JFrame {
 public ChatFrame(String username) {
 
     initComponents();
-
+    setLocationRelativeTo(null);
+    
     // Change background colour
     getContentPane().setBackground(new java.awt.Color(230, 240, 255));
 
@@ -129,6 +130,7 @@ private void receiveMessages() {
         jLabel2 = new javax.swing.JLabel();
 
         setDefaultCloseOperation(javax.swing.WindowConstants.EXIT_ON_CLOSE);
+        setTitle("Messenger App - Chat ");
 
         txtChat.setColumns(20);
         txtChat.setRows(5);
@@ -165,7 +167,7 @@ private void receiveMessages() {
                 .addComponent(jLabel1)
                 .addPreferredGap(javax.swing.LayoutStyle.ComponentPlacement.RELATED)
                 .addComponent(jScrollPane1, javax.swing.GroupLayout.PREFERRED_SIZE, 124, javax.swing.GroupLayout.PREFERRED_SIZE)
-                .addPreferredGap(javax.swing.LayoutStyle.ComponentPlacement.RELATED, 23, Short.MAX_VALUE)
+                .addPreferredGap(javax.swing.LayoutStyle.ComponentPlacement.RELATED, 98, Short.MAX_VALUE)
                 .addComponent(jLabel2)
                 .addPreferredGap(javax.swing.LayoutStyle.ComponentPlacement.RELATED)
                 .addComponent(txtMessage, javax.swing.GroupLayout.PREFERRED_SIZE, 35, javax.swing.GroupLayout.PREFERRED_SIZE)

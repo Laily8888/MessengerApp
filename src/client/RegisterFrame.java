@@ -74,6 +74,7 @@ public class RegisterFrame extends javax.swing.JFrame {
         jLabel2.setText("Create New Account");
 
         jLabel1.setFont(new java.awt.Font("Segoe UI", 0, 14)); // NOI18N
+        jLabel1.setForeground(new java.awt.Color(51, 51, 51));
         jLabel1.setText("Register to continue");
 
         jLabel6.setIcon(new javax.swing.ImageIcon(getClass().getResource("/images/newuser.png"))); // NOI18N
@@ -94,7 +95,9 @@ public class RegisterFrame extends javax.swing.JFrame {
 
         txtConfirmPassword.setFont(new java.awt.Font("Segoe UI", 0, 14)); // NOI18N
 
-        btnRegister.setFont(new java.awt.Font("Segoe UI", 0, 14)); // NOI18N
+        btnRegister.setBackground(new java.awt.Color(51, 153, 255));
+        btnRegister.setFont(new java.awt.Font("Segoe UI", 1, 14)); // NOI18N
+        btnRegister.setForeground(new java.awt.Color(255, 255, 255));
         btnRegister.setText("Register");
         btnRegister.addActionListener(this::btnRegisterActionPerformed);
 
