@@ -23,16 +23,33 @@ public class ChatFrame extends javax.swing.JFrame {
     private PrintWriter writer;
     private String username;
 
-    public ChatFrame(String username) {
+public ChatFrame(String username) {
 
-        initComponents();
+    initComponents();
 
-        this.username = username;
+    // Change background colour
+    getContentPane().setBackground(new java.awt.Color(230, 240, 255));
 
-        connectToServer();
-    
+    // Change Chat text colour
+    jLabel1.setForeground(new java.awt.Color(0, 70, 140));
 
-    
+    // Change Enter Message text colour
+    jLabel2.setForeground(new java.awt.Color(0, 70, 140));
+
+    // Change message box colour
+    txtMessage.setBackground(new java.awt.Color(255, 255, 255));
+
+    // Change chat box colour
+    txtChat.setBackground(new java.awt.Color(245, 250, 255));
+
+    // Change Send button colour
+    btnSend.setBackground(new java.awt.Color(0, 120, 215));
+    btnSend.setForeground(java.awt.Color.WHITE);
+
+
+    this.username = username;
+
+    connectToServer();
 }
 
     /**
